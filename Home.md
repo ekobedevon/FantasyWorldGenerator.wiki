@@ -9,4 +9,4 @@ As a longterm DM of 6+ years, I have run multiple homebrew campaigns, and often 
 This tool is licensed under GPL. This is because I want the tool to be open for people to modify and spin off so that other game masters and story tellers can create sci-fi, dark fantasy, etc.. versions that build upon the original tool. A tool as invaluable as this one should not be put behind a pay wall and instead should be freely shared.
 
 ### Wiki Outline
-Below is a general outline of the wiki in order to give you a good idea of how each component works. I would recommend starting at the introduction page and working from there.
+Below is a general outline of the wiki in order to give you a good idea of how each component works. I would recommend starting at the [introduciton](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Introduction)page and working from there.
