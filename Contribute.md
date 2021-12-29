@@ -1,5 +1,5 @@
 # How you can help
-Simply put I am only 1 person, so some of the more tediuos tasks like typing out names can take alot of time away from the work I am doing on the code. Below are a list of ways that you can contribute to the project with and without writing any code.
+Simply put I am only 1 person, so some of the more tedious tasks like typing out names can take a lot of time away from the work I am doing on the code. Below are a list of ways that you can contribute to the project with and without writing any code.
 
 ## Without code
 The main way to contribute without code is expanded the list in Json Data. List such as the names are very small as they were made to be examples, any names you would like to contribute would be greatly appreciated in order to add to the diversity to the world. The same goes with any of the lists in the program.
