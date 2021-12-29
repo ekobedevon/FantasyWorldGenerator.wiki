@@ -33,4 +33,4 @@ This one is as simple as it sounds, simple download the latest version either st
 ### On Startup
 The first time you run the program, if not already present, it will generate an "Export" folder that will store all exports you make. From there you can experiment clicking through the menus.
 
-When you are ready you can head to the next part in the wiki, NPCS.
+When you are ready you can head to the next part in the wiki, [NPCS](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/NPCS).
