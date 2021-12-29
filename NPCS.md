@@ -31,5 +31,5 @@ This has both an answer and a solution that will be implemented in the future. T
 And once generator has the base scale I strive for, that will be one of the first things I go back to and add in. But for now, as this is a solo project, I must minimize scope when ever possible.
  
 
-After reading this feel free to head to the next portion, buildings!
+After reading this feel free to head to the next portion, [Buildings](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Buildings)!
 
