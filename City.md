@@ -16,7 +16,7 @@ Currently Population is set to 1 by default, eventually this will be changed whe
 ### Local buildings
 Each city has at least 10 unique buildings that allow the players to explore the town, each with their own NPCs and hooks.
 
-#### Wandering NPCs
+### Wandering NPCs
 These are NPCs that your party might run into while just walking around including the local leaders. They might meet in one of the buildings, or while entering town as an event happens in the middle of town square.
 
 
