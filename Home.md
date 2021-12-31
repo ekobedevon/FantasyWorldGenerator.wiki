@@ -10,3 +10,16 @@ This tool is licensed under GPL. This is because I want the tool to be open for 
 
 ### Wiki Outline
 Below is a general outline of the wiki in order to give you a good idea of how each component works. I would recommend starting at the [introduciton](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Introduction) page and working from there.
+
+#### Wiki Index
+##### General
+* [Home](https://github.com/ekobedevon/FantasyWorldGenerator/wiki)
+* [Introduction](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Introduction)
+* [NPCS](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/NPCS)
+* [Buildings](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Buildings)
+* [Cities](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/City)
+* [Regions](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Regions)
+* [Exporting](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Exporting)
+
+###### Technical
+* [How to Contribute](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/How-to-Contribute)
