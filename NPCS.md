@@ -7,6 +7,7 @@ When a NPC is generated it is given 5 traits to define itself.
 3. Sex
 4. Age
 5. Current Profession
+6. Personality Traits/Origin
 
 ## Why these?
 When designing this program, the goal is to minimize the trivial parts of world building, things that when randomly generated have very little effect on how the game is played allowing you to focus on what really matters. With this comes some decisions that needed to be made.
@@ -18,6 +19,10 @@ How races are included in your world is talked more in depth in the [ADD LATER] 
 Professions are generated in 2 ways depending on how the NPC is generated. The first being if the NPC is generated alone, the second being as part of a larger structure.
 #### Alone
 If the NPC is generated alone, its profession is picked from a master list of all professions available.
+
+## Personal Details/Origin
+In order to help guide your role playing, origins are include in order to help you plan the backstory and actions of the NPC.
+
 
 #### Part of larger structure
 When a building or larger organization is generated, it will always generate a "Owner" of said organization. This person is supposed to represent either the literal owner of said group/building, or just the most influential person in the organization. Because of this when those larger classes are generated, they automatically update the tile of their "Owner" to reflect such. This give titles such as "Leader of X" or "Owner and Operator of Y".
