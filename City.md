@@ -26,5 +26,5 @@ The Nearby locations are randomly generated and sometimes might not make sense. 
 ### Hooks
 Similar to the hooks for buildings, these are more simple lines to guide your plot and party. The only difference here being that when generated, they reference the nearby LOIs, making the world feel more connected.
 
-Currently this is all that is generated, so next up is [Exporting](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Exporting)!
+After reading here, feel free to head to [Regions](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Regions)
 
