@@ -1,6 +1,6 @@
 # Regions
 ## Generation
-When a Building is generated it is given 5 traits to define itself.
+When a Region is generated it is given 9 traits to define itself.
 
 1. Region Name
 2. Total Population
