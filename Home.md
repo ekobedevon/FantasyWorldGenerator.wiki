@@ -1,6 +1,6 @@
-## Welcome to the Fantasy World Generator wiki!
+## Welcome to the Abnormal World Generator wiki!
 
-FWG is a worldbuilding detail generator by Kobe Edmond.
+AWG is a world-building detail generator by Kobe Edmond.
 
 ### Why?
 As a longterm DM of 6+ years, I have run multiple homebrew campaigns, and often what gets me burned out the most is the small details. To solve this issue, I developed this tool in order to help fill in those small details allowing me to focus on the big picture.
@@ -22,4 +22,5 @@ Below is a general outline of the wiki in order to give you a good idea of how e
 * [Exporting](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Exporting)
 
 ###### Technical
+* [Customization](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Customizing-Your-Generator)
 * [How to Contribute](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/How-to-Contribute)
