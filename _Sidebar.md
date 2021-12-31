@@ -9,4 +9,5 @@
 * [Exporting](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Exporting)
 
 ## Technical
+* [Customization](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Customizing-Your-Generator)
 * [How to Contribute](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/How-to-Contribute)
