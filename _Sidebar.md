@@ -5,6 +5,7 @@
 * [NPCS](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/NPCS)
 * [Buildings](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Buildings)
 * [Cities](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/City)
+* [Regions](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Regions)
 * [Exporting](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Exporting)
 
 ## Technical
