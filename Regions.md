@@ -27,5 +27,5 @@ Similar to with cities, Locations of interest are generated in order help you cr
 ### Regional Hooks
 Similar to the hooks for cities, these are more simple lines to guide your plot and party. The only difference here being that when generated, they reference Cities and LOIs, making the world feel more connected.
 
-Currently this is all that is generated, so next up is [Exporting](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Exporting)!
+Currently this is all that is generated, so next up is [Continent](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Continent)!
 
