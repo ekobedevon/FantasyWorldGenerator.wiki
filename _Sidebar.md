@@ -7,7 +7,7 @@
 * [Cities](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/City)
 * [Regions](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Regions)
 * [Continents](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Continent)
-* [Continents](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Worlds)
+* [Worlds](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Worlds)
 
 ## Technical
 * [Exporting](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Exporting)
