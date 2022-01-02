@@ -25,5 +25,5 @@ Continental Powers are potential villains for your game, each of them come with 
 Similar to with regions, Locations of interest are generated in order help you create places for your party to interact with. With regions there are 2 classes of LOIs, Major and Minor. Major locations are places that have significant impact on your area, stories are told about them, adventurers come from across the lands to try their luck in looting them. Minor Locations are simply places that are more known by the locals, they might be talked about by some outsiders, but in general they are more the topic of region folktales.
 
 
-Currently this is all that is generated, so next up is [Exporting](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Exporting)!
+Currently this is all that is truly generated, to see why check out [Worlds](https://github.com/ekobedevon/FantasyWorldGenerator/wiki/Worlds)!
 
