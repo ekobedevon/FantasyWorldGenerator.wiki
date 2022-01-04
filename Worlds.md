@@ -18,6 +18,15 @@ When ever you start the program, it will generate a world name. This is a unique
 
 ## General World Details
 As the world generator gets more and more detail, one of the goals is to reduce the overall "randomness" and add connections between parts in the world. As that comes to fruition, that will be detail below. All of these "connection" details will be toggle export allowing you to decided if you want them as their own folders.
-
+{"Agriculture": "Whurbin Graybeard, Diety of the Agriculture domain", "Air": "Dreali Iathrana, Diety of the Air domain", "Avarice": "Gell of Forgotten Snakes, Diety of the Avarice domain
 ### Pantheon
-When your world starts, it will create a pantheon that is used for the rest of the generation. This allows characters and locations to be linked by what gods they follow. If toggled to export, the world will generate a single folder that will create a file for each god of each domain.
+Upon starting the program, if their is not pantheon file in your settings, the program will create one for you to use in generation. This will be used for all generation for the program unless you choose to generate a new one. This also means by modifying the file, you can import your own custom pantheons for your world. Simply replace or create pantheon.json in settings with a file in the following format:
+`
+{
+"Domain A":God of domain A,
+ "Domain B":God of domain B
+}
+`
+Adding lines for each god you have in your world.
+
+This allows characters and locations to be linked by what gods they follow. If toggled to export, the world will generate a single folder that will create a file for each god of each domain.
